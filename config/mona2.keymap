@@ -91,7 +91,7 @@
         shortpass: shortpass {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&none &kp LS(N) &kp U &kp M &kp E &kp N &kp O &kp R &kp I &kp A &kp N &kp O &kp S &kp N1 &kp EXCL>;
+            bindings = <&none &kp LS(S) &kp I &kp L &kp M &kp A &kp R &kp I &kp L &kp L &kp I &kp O &kp N &kp N1 &kp EXCL>;
             label = "SHORTPASS";
         };
 

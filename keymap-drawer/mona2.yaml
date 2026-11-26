@@ -16,7 +16,7 @@ layers:
   - D
   - F
   - G
-  - HOME
+  - '?'
   - H
   - J
   - K
@@ -28,7 +28,7 @@ layers:
   - V
   - B
   - BT
-  - END
+  - ':'
   - N
   - M
   - ','

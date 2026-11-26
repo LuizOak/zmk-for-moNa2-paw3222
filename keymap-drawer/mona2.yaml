@@ -42,7 +42,7 @@ layers:
   - {t: T, h: LEFT SHIFT}
   - RIGHT CONTROL
   - {t: SPACE, h: NAV}
-  - LEFT GUI
+  - RIGHT ALT
   NAV:
   - ESCAPE
   - '2'

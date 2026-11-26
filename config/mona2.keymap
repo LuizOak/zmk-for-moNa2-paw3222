@@ -114,7 +114,7 @@
 &kp TAB           &kp TAB  &kp LEFT_GUI  &mo 3  &lt 2 SPACE  &mt LEFT_SHIFT T      &kp RIGHT_CONTROL  &lt 1 SPACE                                &kp RIGHT_ALT
             >;
 
-            sensor-bindings = <&scroll_up_down>;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
             display-name = "BASE";
         };
 
@@ -144,10 +144,10 @@
 
         MOUSE {
             bindings = <
-&trans     &trans     &trans       &trans         &trans                      &trans         &trans    &EXCremovedup  &trans    &trans
-&mo 5      &mkp MB1   &kp PAGE_UP  &kp PAGE_DOWN  &trans              &trans  &kp LC(C)      &mkp MB1  &mkp MB3       &mkp MB2  &mo 5
-&kp LC(A)  &kp K_CUT  &kp K_COPY   &kp K_PASTE    &trans  &trans      &trans  &kp LS(LC(V))  &mkp MB4  &trans         &mkp MB5  &trans
-&trans     &trans     &trans       &trans         &trans  &trans      &trans  &trans                                            &trans
+&trans     &trans     &trans       &trans         &trans                      &trans         &trans    &trans    &trans    &trans
+&mo 5      &mkp MB1   &kp PAGE_UP  &kp PAGE_DOWN  &trans              &trans  &kp LC(C)      &mkp MB1  &mkp MB3  &mkp MB2  &mo 5
+&kp LC(A)  &kp K_CUT  &kp K_COPY   &kp K_PASTE    &trans  &trans      &trans  &kp LS(LC(V))  &mkp MB4  &trans    &mkp MB5  &trans
+&trans     &trans     &trans       &trans         &trans  &trans      &trans  &trans                                       &trans
             >;
 
             sensor-bindings = <&scroll_up_down>;

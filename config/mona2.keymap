@@ -114,7 +114,7 @@
 &kp TAB           &kp TAB  &kp LEFT_GUI  &mo 3  &lt 2 SPACE  &mt LEFT_SHIFT T      &kp RIGHT_CONTROL  &lt 1 SPACE                                &kp RIGHT_ALT
             >;
 
-            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
+            sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>;
             display-name = "BASE";
         };
 
@@ -138,7 +138,7 @@
 &kp F11       &kp F12       &trans          &trans            &trans  &trans      &trans     &trans                                                  &trans
             >;
 
-            sensor-bindings = <&scroll_up_down>;
+            sensor-bindings = <&inc_dec_kp C_BRIGHTNESS_DEC C_BRIGHTNESS_INC>;
             display-name = "NUM";
         };
 
